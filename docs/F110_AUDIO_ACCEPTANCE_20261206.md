@@ -1,0 +1,3 @@
+# F110 board-specific audio acceptance requirements — 2026-12-06
+
+A declared headset input interface does not establish a physical analog connector. Board-level accessory detection may share codec, amplifier, USB routing, microphone and touch-noise dependencies. Do not disable an entire accessory-detection driver on name alone. Require exact board source provenance, connector topology, baseline idle routing, actual USB digital audio and Bluetooth tests, speaker/mic preservation, and reproducible candidate validation. Keep source analysis, build success, physical boot, carrier acceptance and OEM approval distinct. Driver correction and firmware deployment remain HOLD. No private telemetry, firmware data or credentials included.
